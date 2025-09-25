@@ -459,6 +459,7 @@
 "Assets/Fries and Seagull/Interior 01/Scripts/Utility/YureiManagerURP.cs"
 "Assets/Fries and Seagull/Interior 01/Scripts/Utility/YureiPostProcessorIdentifier.cs"
 "Assets/Scripts/JsonHelper.cs"
+"Assets/Scripts/PauseMenu.cs"
 "Assets/Scripts/Program.cs"
 "Assets/Scripts/ProgramRepository.cs"
 "Assets/Scripts/ProgramsLoader.cs"
